@@ -1,0 +1,12 @@
+{
+    "target_domain": "github.com",
+    "scan_date": "2026-07-05 18:31:09.818500",
+    "total_found": 5,
+    "subdomains": [
+        "www.github.com",
+        "api.github.com",
+        "blog.github.com",
+        "test.github.com",
+        "docs.github.com"
+    ]
+}
